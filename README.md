@@ -9,14 +9,25 @@ Personal Wealth OS for Saudi individuals — know your net worth, health score, 
 ```bash
 pnpm install
 pnpm db:push
+```
+
+**شغّل خادمين في نافذتين منفصلتين:**
+
+```bash
+# Terminal 1 — API
+pnpm dev:api
+
+# Terminal 2 — الواجهة
+pnpm dev:web
+```
+
+ثم افتح: **http://localhost:3000**
+
+> ⚠️ يجب تشغيل الـ API والويب معاً. بدون `dev:api` لن يعمل التسجيل أو البيانات.
+
+```bash
 pnpm build
 pnpm test
-
-# API server
-pnpm --filter @atlas/server dev
-
-# Web app (mobile-first)
-pnpm --filter @atlas/web dev
 ```
 
 - API: http://localhost:3001/trpc

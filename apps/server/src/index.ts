@@ -27,7 +27,7 @@ app.use(
   }),
 );
 
-app.listen(port, () => {
-  console.log(`Atlas API running on http://localhost:${port}`);
-  console.log(`tRPC endpoint: http://localhost:${port}/trpc`);
+app.listen(port, '0.0.0.0', () => {
+  console.log(`Atlas API running on http://0.0.0.0:${port}`);
+  console.log(`tRPC endpoint: http://0.0.0.0:${port}/trpc`);
 });

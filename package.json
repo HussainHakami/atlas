@@ -5,6 +5,9 @@
     "build": "turbo build",
     "test": "turbo test",
     "dev": "turbo dev",
+    "dev:api": "pnpm --filter @atlas/server dev",
+    "dev:web": "pnpm --filter @atlas/web dev",
+    "start": "pnpm db:push && pnpm dev:api & pnpm dev:web",
     "db:generate": "pnpm --filter @atlas/database generate",
     "db:migrate": "pnpm --filter @atlas/database migrate",
     "db:push": "pnpm --filter @atlas/database push"
