@@ -1,0 +1,29 @@
+{
+  "name": "@atlas/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@atlas/dashboard": "workspace:*",
+    "@atlas/data": "workspace:*",
+    "@atlas/intelligence-engine": "workspace:*",
+    "@atlas/store": "workspace:*",
+    "@atlas/wealth-engine": "workspace:*",
+    "@trpc/server": "^11.4.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
