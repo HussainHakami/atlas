@@ -1,0 +1,20 @@
+{
+  "name": "atlas",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "test": "turbo test",
+    "dev": "turbo dev",
+    "dev:api": "pnpm --filter @atlas/server dev",
+    "dev:web": "pnpm --filter @atlas/web dev",
+    "start": "pnpm db:push && pnpm dev:api & pnpm dev:web",
+    "db:generate": "pnpm --filter @atlas/database generate",
+    "db:migrate": "pnpm --filter @atlas/database migrate",
+    "db:push": "pnpm --filter @atlas/database push"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  },
+  "packageManager": "pnpm@9.15.9"
+}
